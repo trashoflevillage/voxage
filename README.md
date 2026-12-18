@@ -13,10 +13,12 @@ Checked items below are currently included. Unchecked are planned.
 ## Usage
 Right now, Voxage isn't in a state where you can use it as a Game Engine.
 
-However, you can check out the current prototype by entering the folder and running the following with command prompt:
+However, you can check out the current prototype by entering the folder and running the following with Developer Command Prompt for VS 2022:
 
 ```
-bin\Debug\raylib-quickstart-main.exe
+.\build-VisualStudio2022.bat
+msbuild voxage.sln /t:Rebuild /p:Configuration=Debug /p:Platform=x64
+.\bin\Debug\raylib-quickstart-main.exe
 ```
 
 However, you can also just go to the same directory and run the .exe you find there.

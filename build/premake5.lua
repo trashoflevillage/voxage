@@ -196,7 +196,14 @@ if (downloadRaylib) then
             ["Game Resource Files/*"] = {"../resources/**"},
         }
         
-        files {"../src/**.c", "../src/**.cpp", "../src/**.h", "../src/**.hpp"}
+        files {
+            "../*.cpp",
+            "../*.h",
+            "../src/**.c",
+            "../src/**.cpp",
+            "../src/**.h",
+            "../src/**.hpp"
+        }
         
         filter {"system:windows", "action:vs*"}
             files {"../src/*.rc", "../src/*.ico"}

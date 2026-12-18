@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E9C7FDCE-D52A-8D73-7EB0-C5296AF258F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{21EB8090-0D4E-1035-B6D3-48EBA215DCB7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files">
+      <UniqueIdentifier>{BAF00917-2652-E724-AFBF-2DD71B201EE4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\assets">
+      <UniqueIdentifier>{7CF6E71E-6806-94EF-D1BF-F80DBDEE8288}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\assets\models">
+      <UniqueIdentifier>{CFF8BE4F-3B67-14CF-8450-CFCEF0FD096B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\assets\textures">
+      <UniqueIdentifier>{EF6F22DF-5B29-8D89-E488-A763504143F9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\voxels">
+      <UniqueIdentifier>{8AA69E4F-76B6-4A20-DF6F-AF3ECB9E39B9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\voxels\template">
+      <UniqueIdentifier>{F5B8FC9E-6172-6749-EAD1-8123568A1DB9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\voxelstates">
+      <UniqueIdentifier>{EB920845-5776-1785-6079-45C1CCDBDDD5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game Resource Files\voxelstates\template">
+      <UniqueIdentifier>{76225100-629F-4443-8B1C-455777F8E0D6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Windows Resource Files">
+      <UniqueIdentifier>{6B659E97-575F-C7E9-40CC-5DFA2C652D56}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Chunk.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="Registries.h" />
+    <ClInclude Include="VoxageApp.h" />
+    <ClInclude Include="VoxelState.h" />
+    <ClInclude Include="constants.h" />
+    <ClInclude Include="globals.h" />
+    <ClInclude Include="json.h" />
+    <ClInclude Include="src\World.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\resource_dir.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Chunk.cpp" />
+    <ClCompile Include="Player.cpp" />
+    <ClCompile Include="VoxageApp.cpp" />
+    <ClCompile Include="VoxelState.cpp" />
+    <ClCompile Include="src\World.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="resources\assets\models\cube.mtl">
+      <Filter>Game Resource Files\assets\models</Filter>
+    </None>
+    <None Include="resources\assets\models\cube.obj">
+      <Filter>Game Resource Files\assets\models</Filter>
+    </None>
+    <None Include="resources\voxels\air.json">
+      <Filter>Game Resource Files\voxels</Filter>
+    </None>
+    <None Include="resources\voxels\stone_stairs.json">
+      <Filter>Game Resource Files\voxels</Filter>
+    </None>
+    <None Include="resources\voxels\template\stairs.json">
+      <Filter>Game Resource Files\voxels\template</Filter>
+    </None>
+    <None Include="resources\voxelstates\air.json">
+      <Filter>Game Resource Files\voxelstates</Filter>
+    </None>
+    <None Include="resources\voxelstates\stone_stairs.json">
+      <Filter>Game Resource Files\voxelstates</Filter>
+    </None>
+    <None Include="resources\voxelstates\template\stairs.json">
+      <Filter>Game Resource Files\voxelstates\template</Filter>
+    </None>
+    <None Include="src\icon.ico">
+      <Filter>Windows Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\application.rc">
+      <Filter>Windows Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\assets\textures\dirt.png">
+      <Filter>Game Resource Files\assets\textures</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
