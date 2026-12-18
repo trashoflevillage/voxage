@@ -305,10 +305,13 @@
     <ClInclude Include="Chunk.h" />
     <ClInclude Include="constants.h" />
     <ClInclude Include="globals.h" />
+    <ClInclude Include="json.h" />
     <ClInclude Include="Player.h" />
+    <ClInclude Include="Registries.h" />
     <ClInclude Include="src\resource_dir.h" />
     <ClInclude Include="src\World.h" />
     <ClInclude Include="VoxageApp.h" />
+    <ClInclude Include="VoxelState.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Chunk.cpp" />
@@ -316,6 +319,7 @@
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\World.cpp" />
     <ClCompile Include="VoxageApp.cpp" />
+    <ClCompile Include="VoxelState.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="src\icon.ico" />

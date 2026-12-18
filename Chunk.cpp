@@ -2,16 +2,22 @@
 #include "Chunk.h"
 #include "raylib.h"
 #include <algorithm>
+#include "VoxelState.h"
 
 void Chunk::DrawChunk() {
 	int x = -1, y = -1, z = -1;
 	while (IterateVoxelPositions(x, y, z)) {
-		if (mVoxelStates[x][y][z] != 0) {
-			int worldX = x, worldY = y, worldZ = z;
-			LocalPositionToWorldPosition(worldX, worldY, worldZ);
-			Color color = Color(255, 0, 0, 255);
-			if (mVoxelStates[x][y][z] == 2) color = Color(0, 0, 255, 255);
-			DrawCube(Vector3(worldX, worldY, worldZ), 1, 1, 1, color);
+		int worldX = x, worldY = y, worldZ = z;
+		LocalPositionToWorldPosition(worldX, worldY, worldZ);
+		VoxelState* state = mVoxelStates[x][y][z];
+		Model* model = state->GetModel();
+		if (model)
+		{
+			Texture2D originalTex = model->materials[0].maps[MATERIAL_MAP_DIFFUSE].texture;
+			Texture2D* tex = state->GetTexture();
+			if (tex) (*model).materials[0].maps[MATERIAL_MAP_DIFFUSE].texture = *tex;
+			DrawModel(*model, Vector3(worldX, worldY, worldZ), 1, WHITE);
+			(*model).materials[0].maps[MATERIAL_MAP_DIFFUSE].texture = originalTex;
 		}
 	}
 }

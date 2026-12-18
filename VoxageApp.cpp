@@ -1,5 +1,6 @@
 #pragma once
 #include "VoxageApp.h"
+#include "VoxelState.h"
 
 VoxageApp::VoxageApp() {
 	mCamera = Camera3D();
@@ -13,6 +14,7 @@ VoxageApp::VoxageApp() {
 	mPlayer.mX = -5;
 	mPlayer.mY = 1;
 	mPlayer.mZ = 0;
+	VoxelState::RegisterVoxelStates();
 }
 
 void VoxageApp::Draw() {

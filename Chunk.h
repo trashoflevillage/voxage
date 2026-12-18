@@ -1,5 +1,6 @@
 #pragma once
 #include "constants.h"
+#include "VoxelState.h"
 
 // Defining a pointer doesnt need an include
 // If I later try to use World methods, it will break without this include, uncomment it
@@ -11,7 +12,7 @@ class World;
 class Chunk
 {
 public:
-	int mVoxelStates[CHUNK_SIZE][CHUNK_SIZE][CHUNK_SIZE];
+	VoxelState* mVoxelStates[CHUNK_SIZE][CHUNK_SIZE][CHUNK_SIZE];
 	int mChunkX;
 	int mChunkY;
 	int mChunkZ;
