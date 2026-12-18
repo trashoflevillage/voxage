@@ -20,3 +20,5 @@ bin\Debug\raylib-quickstart-main.exe
 ```
 
 However, you can also just go to the same directory and run the .exe you find there.
+
+If you press 'E', a voxel will be placed at your position. 'R' will remove it.
